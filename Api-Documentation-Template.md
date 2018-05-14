@@ -1,14 +1,14 @@
 **Title**
 ----
-  <!--<_Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple)._>-->
+  <!--Additional information about your API call-->
 
 * **URL**
 
-   <!--<_The URL Structure (path only, no root url)_>-->
+   <!--The URL Structure (path only, no root url)-->
 
 * **Method:**
   
-  <!--<_The request type_>-->
+  <!--The request type-->
 
   `GET` | `POST` | `DELETE` | `PUT`
   
@@ -26,31 +26,49 @@
 
 * **Data Params**
 
-  <!--<_If making a post request, what should the body payload look like? URL Params rules apply here too._>-->
+  <!--If making a post request, what should the body payload look like? URL Params rules apply here too._>-->
 
 * **Success Response:**
   
-  <!--<_What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!_>-->
+  <!--What should the status code be on success and is there any returned data?-->
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12 }`
+    **Content:** 
+
+```javascript
+{ id : 12 }
+```
  
 * **Error Response:**
 
-  <!--<_Most endpoints will have many ways they can fail. From unauthorized access, to wrongful parameters etc. All of those should be liste d here. It might seem repetitive, but it helps prevent assumptions from being made where they should be._>-->
+  <!--<_Most endpoints will have many ways they can fail.-->
 
   * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
+    **Content:** 
+
+```javascript
+
+{ error : "Log in" }
+
+```
 
   OR
 
   * **Code:** 422 UNPROCESSABLE ENTRY <br />
-    **Content:** `{ error : "Email Invalid" }`
+    **Content:** 
+
+```javascript
+{ error : "Email Invalid" }
+```
 
 * **Sample Call:**
+ <!--Just a sample call to your endpoint in a runnable format-->
 
-  <!--<_Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable._> -->
+```javascript
 
+```
+
+ 
 * **Notes:**
 
-  <!--<_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> -->
+  <!--This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here. -->
