@@ -1,4 +1,4 @@
-# TODAS OS ENDPOINTS EM /api/users/
+# TODOS OS ENDPOINTS EM /api/users/
 
 
 **Listagem de todos os usuários**
