@@ -313,8 +313,8 @@
   <!--If making a post request, what should the body payload look like?-->
 
    **Optional:**
- 
-     `favTeams: Joi.array()`
+     lista de ids de todos os times, array
+     `favTeams: [team1.id, team2.id, team3.id, ...]`
 
 
 
